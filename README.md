@@ -7,8 +7,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vamsi--krishna01-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/vamsi-krishna01)
 [![Portfolio](https://img.shields.io/badge/Portfolio-vamsi--portfolio-000000?style=flat&logo=vercel)](https://vamsi-portfolio-puce.vercel.app)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Knight_1900%2B-FFA116?style=flat&logo=leetcode)](https://leetcode.com)
-[![Play Store](https://img.shields.io/badge/Play_Store-2_live_apps-34A853?style=flat&logo=google-play)](https://play.google.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Knight_1900%2B-FFA116?style=flat&logo=leetcode)](https://leetcode.com/u/vamsi_krishna_01/)
 
 </div>
 
